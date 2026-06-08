@@ -1,0 +1,37 @@
+.youth-heading{
+    background:radial-gradient(circle, red, yellow,rgb(22, 216,);
+}
+.top-heading{
+    background-color:rgb(99, 221, 160);
+}
+.card-one {
+    padding-top: 20px;
+}
+.custom-card{
+    box-shadow: #1F2937;
+    box-shadow: transparent;
+}
+.footup {
+    background-color:#1F2937;
+    padding-bottom: 20px;
+    margin-top: 70px;
+}
+
+.get-touch {
+    color: #fff;
+}
+
+.useful-link {
+    color: #fff;
+}
+
+.use {
+    color: #fff;
+}
+
+.footer {
+    background-color: rgb(16, 8, 8);
+    color: #fff;
+    text-align: center;
+    padding-top: 5px;
+}
